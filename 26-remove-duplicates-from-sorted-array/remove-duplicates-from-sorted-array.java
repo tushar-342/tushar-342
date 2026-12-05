@@ -8,8 +8,8 @@ class Solution {
                 j++;
                 continue; //skip
             }
+            nums[i+1] = nums[j];
             i++;
-            nums[i] = nums[j];
             j++;
             res++;
 
